@@ -1,5 +1,7 @@
 # Home Lab — Cybersecurity Practice Environment
 
+> 🤖 **Try this lab with AI:** copy the prompt in [AI-WALKTHROUGH.md](AI-WALKTHROUGH.md) into any AI assistant for a guided walkthrough (Easy / Medium / Advanced).
+
 ## 📌 Objective
 A personal lab environment for hands-on practice of the concepts studied for the CompTIA Security+ (SY0-701) certification: network scanning, vulnerability assessment, hardening and — in the future — incident response and Active Directory security. This repository documents the lab infrastructure and serves as the foundation for the later projects in the portfolio.
 
